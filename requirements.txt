@@ -1,0 +1,6 @@
+# Core computer vision, tracking, math, and audio dependencies
+# Compatible with Python 3.13 and MediaPipe Tasks API (0.10.30+ / 1.x)
+opencv-python>=4.10.0,<6.0.0
+mediapipe>=0.10.30,<2.0.0
+numpy>=2.0.0,<3.0.0
+pygame>=2.6.0,<3.0.0

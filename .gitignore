@@ -1,0 +1,27 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv*
+venv/
+env/
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# MediaPipe task model binaries (~5-30 MB).
+# Download them by running:
+#   python scripts/download_models.py
+# Or force a fresh download with:
+#   python scripts/download_models.py --force
+models/*.task
